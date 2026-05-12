@@ -23,7 +23,7 @@ export default function Home() {
 
         <FadeIn direction="up" className="relative z-10 max-w-3xl px-4 flex flex-col items-center mt-16">
           <span className="bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-full mb-6 shadow-sm">
-            SoulBond Matrimony
+            Add Text Here
           </span>
           <h1 className="text-5xl md:text-7xl font-serif text-white leading-tight mb-4 drop-shadow-lg">
             Find Your Perfect <br />
@@ -128,11 +128,11 @@ export default function Home() {
         </div>
         <FadeIn direction="up" className="container mx-auto px-6 relative z-10 text-center max-w-3xl">
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-gray-900 leading-snug mb-8">
-            "Your journey to a lifelong partnership starts with a single, meaningful step."
+            Add Text Here
           </h2>
           <div className="w-24 h-[2px] bg-[#C89B3C] mx-auto mb-6"></div>
           <p className="text-[#C89B3C] italic font-serif text-xl">
-            - The SoulBond Philosophy
+            Add Text Here
           </p>
         </FadeIn>
       </section>
@@ -141,9 +141,9 @@ export default function Home() {
       <footer className="bg-[#F5F2EA] py-12 border-t border-[#EAE3D1]">
         <div className="container mx-auto px-6 max-w-6xl flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
           <div className="flex flex-col gap-2 items-center md:items-start">
-            <span className="text-2xl font-serif text-[#C89B3C] font-bold">SoulBond</span>
+            <span className="text-2xl font-serif text-[#C89B3C] font-bold">Add Text Here</span>
             <p className="text-gray-500 text-sm max-w-[250px]">
-              © 2024 SoulBond Matrimony. Built for life-long partnerships.
+              Add Text Here
             </p>
           </div>
 
