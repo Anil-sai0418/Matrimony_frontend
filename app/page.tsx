@@ -8,11 +8,11 @@ export default function Home() {
     <div className="min-h-screen flex flex-col">
 
       {/* Hero Section */}
-      <section className="relative h-[80vh] min-h-[600px] flex items-center justify-center text-center">
+      <section className="relative h-[95vh] min-h-[700px] flex items-center justify-center text-center">
         {/* Background Image Setup */}
         <div className="absolute inset-0 z-0">
           <Image 
-            src="/sunset-bg.png" 
+            src="/hero-bg.jpg" 
             alt="Beautiful Sunset" 
             fill 
             priority
@@ -34,15 +34,7 @@ export default function Home() {
           </p>
         </FadeIn>
 
-        {/* Bottom Curve/Wave effect */}
-        <div className="absolute bottom-0 left-0 right-0 h-24 overflow-hidden z-10">
-           <svg viewBox="0 0 1440 120" className="absolute bottom-0 w-full h-full preserve-3d" preserveAspectRatio="none">
-             {/* Creating layers for the 3D-ish rolling hills effect */}
-             <path d="M0,60 C320,120 420,-20 720,40 C1020,100 1120,-20 1440,40 L1440,120 L0,120 Z" fill="#1B3819" opacity="0.8" />
-             <path d="M0,80 C280,0 480,120 720,80 C960,40 1160,120 1440,80 L1440,120 L0,120 Z" fill="#244B22" opacity="0.9"/>
-             <path d="M0,100 C320,40 420,120 720,100 C1020,80 1120,120 1440,100 L1440,120 L0,120 Z" fill="#2B5929" />
-           </svg>
-        </div>
+
       </section>
 
       {/* Features Section */}
@@ -128,11 +120,10 @@ export default function Home() {
         </div>
         <FadeIn direction="up" className="container mx-auto px-6 relative z-10 text-center max-w-3xl">
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-gray-900 leading-snug mb-8">
-            Add Text Here
+            True marriage is choosing each other.
           </h2>
-          <div className="w-24 h-[2px] bg-[#C89B3C] mx-auto mb-6"></div>
           <p className="text-[#C89B3C] italic font-serif text-xl">
-            Add Text Here
+
           </p>
         </FadeIn>
       </section>
